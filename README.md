@@ -1,20 +1,59 @@
-# Ian Xiaohei Illustrations
+# KylinWit Illustrations
 
-> 把中文文章里的判断、流程、状态和隐喻，变成一张张白底、手绘、怪诞但清爽的正文配图。
+> 基于 [Ian Xiaohei Illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations) 工作流体系定制的 **KylinWit 中文正文配图 Skill**——以专属 IP **「山瑞师兄」** 为主角，把文章里的判断、取舍、流程、平衡与隐喻，变成一张张纯白底、清爽利落、有记忆点的 2D 手绘编辑插画。
 >
-> 16:9 横版 | 小黑 IP | 纯白手绘 | 少量红橙蓝中文批注 | Codex Skill
+> 16:9 横版 | 山瑞师兄 IP | 纯白编辑点彩（1A 风格） | 道具纯白黑线 | AI Agent Skill
 
 ---
 
-## 这个仓库是什么?
+## 这个仓库是什么？
 
-Ian Xiaohei Illustrations 是一个 Codex Skill，用来指导 AI Agent 为中文文章、帖子、博客、Notion 文档和方法论内容生成正文配图。
+**KylinWit Illustrations**（`darkhe/kylinwit-illustrations`）是一个 AI Agent Skill，用来指导 Codex 及其他支持 `SKILL.md` 的 Agent 为中文文章、公众号、博客、Notion 文档和方法论内容生成正文配图。
 
-它不是通用插画 prompt，也不是 PPT 信息图模板。它的核心目标是：先理解文章里的认知锚点，再把其中一个判断、流程、结构、状态或隐喻，变成一张有记忆点的 16:9 手绘解释图。
+它不是通用插画 prompt，也不是 PPT 信息图模板。它的核心目标是：先理解文章里的认知锚点，再把其中一个判断、取舍、流程、平衡或隐喻，变成一张清爽、克制、有辨识度的 16:9 手绘解释图。
 
-默认视觉 IP 是“小黑”：一个黑色实心、白点眼、细腿、空表情的小角色。小黑不是吉祥物，不是贴纸，也不是站在角落里的装饰物，而是正在认真参与系统运转的荒诞工作者。
+专属视觉 IP 是 **「山瑞师兄」**：2D 轻手绘编辑点彩形象——刺猬感上翘黑色短发、清朗眉眼、细小胡子与尖山羊胡、浅米白交领中式道袍配朱砂红领边袖口、深炭黑束脚裤与运动鞋。他不是角落摆拍的吉祥物，而是亲手蹲下来折回多余功能、拉开巨型原稿核对原句、推近杠杆恢复平衡、逐块铺出信任之桥的冷静实干家。
 
-一句话：**让 AI 不只是“配一张图”，而是把文章里的一个关键认知动作画出来。**
+一句话：**让 AI 不只是“配一张图”，而是让山瑞师兄把文章里的关键认知动作演给你看。**
+
+---
+
+## 视觉风格（1A 清爽白底编辑点彩版）
+
+- **纯白画布**：纯平白底（`#FFFFFF`），不要米色纸纹、暖灰、阴影、渐变
+- **人物与道具的清爽分工**：
+  - **山瑞师兄**：干净 2D 墨线 + 清爽平涂轻点彩（约 4 头身编辑插画比例），成为画面唯一视觉锚点
+  - **概念道具**：严格保持**纯白底 + 利落黑色手绘墨线（`#11100F`）**，不厚涂、不加 3D 金属渐变，阅读极度清爽
+- **克制的山瑞功能色**（道具上默认只启用 0–1 种功能色）：
+  - **朱砂** `#D94E34` / `#FF5A36`：关键点、卡点、核对标记（与山瑞师兄领边呼应）
+  - **玉石绿** `#00A86B`：已发生的有效变化、达成平衡、校准刻线
+  - **晴空青** `#43C6F3`：反馈回路、参照线、衔接提示
+- **大量留白与极简批注**：主体场景占画面约 45%–60%，配 2–6 处墨黑短手写中文批注
+- **一张图只讲一个核心隐喻**：山瑞师兄必须亲手承担核心动作，沉稳冷幽默，不卖萌、不 PPT
+
+---
+
+## 示例效果（山瑞师兄 · 1A 校准样片）
+
+以下 4 张样片分别覆盖「产品取舍」「AI 溯源」「系统平衡」「信任建立」四类常见中文文章题材，用于校准画风、人物一致性、线条密度与功能色克制：
+
+### 01 · 够用就好（产品取舍）
+
+![够用就好](examples/images/01-enough-is-enough.png)
+
+### 02 · 溯源核对（AI 工作流）
+
+![溯源核对](examples/images/02-verify-the-source.png)
+
+### 03 · 调节用力（健康与系统平衡）
+
+![调节用力](examples/images/03-adjust-daily-load.png)
+
+### 04 · 证据铺桥（信任建立与方法论）
+
+![证据铺桥](examples/images/04-trust-by-evidence.png)
+
+这些图片仅作画风与人物校准样例，不是构图模板。实际使用时应从当前文章重新发明物理隐喻，不要照抄已有案例的物件和构图。
 
 ---
 
@@ -22,18 +61,18 @@ Ian Xiaohei Illustrations 是一个 Codex Skill，用来指导 AI Agent 为中�
 
 特别适合：
 
-- 写中文文章，需要正文配图和文章插图的人
-- 做知识型内容、方法论内容、AI 工作流内容的人
-- 想把抽象判断画成具体隐喻的人
-- 想要一种比 PPT 信息图更轻、更怪、更有个人识别度的配图风格的人
-- 用 Codex 做内容生产，希望稳定复用一套视觉语言的人
+- 写中文文章、博客、公众号、Notion 文档，需要正文配图和文章插图的人
+- 做 AI 工作流、产品思考、一人公司、方法论、健康与生活洞察内容的人
+- 想把抽象判断画成具体、机智、低科技物理隐喻的人
+- 想要一种比 PPT 信息图更轻、比火柴人更有质感、兼具东方现代书卷气的固定视觉语言的人
+- 使用 Codex 或其他支持 `SKILL.md` 的 AI Agent 做内容生产的人
 
 不适合：
 
-- 想要商业插画、品牌 KV 或精致扁平插画的人
-- 想要传统 PPT 信息图、复杂架构图或流程图的人
-- 想要儿童卡通、可爱 IP、表情包风格的人
-- 想把大量正文、长段解释或完整课程页塞进一张图里的人
+- 想要 3D 盲盒、商业海报、品牌 KV 或华丽扁平矢量插画的人
+- 想要传统 PPT 信息图、复杂系统架构图或密集流程图的人
+- 想要儿童卡通、Q 版大头卖萌表情包风格的人
+- 想把大段正文或完整课程页塞进一张图里的人
 - 需要严格可编辑矢量源文件的人
 
 ---
@@ -43,8 +82,8 @@ Ian Xiaohei Illustrations 是一个 Codex Skill，用来指导 AI Agent 为中�
 默认输出：
 
 - 16:9 横版正文配图
-- 一篇文章的 4-8 张 shot list
-- 每张图的主题、核心意思、结构类型、小黑动作和中文标注建议
+- 一篇文章的 4–8 张 shot list
+- 每张图的主题、核心意思、结构类型、山瑞师兄动作和中文标注建议
 - 最终 PNG 图片，保存到 workspace 的 `assets/<article-slug>-illustrations/`
 
 默认不输出：
@@ -56,78 +95,26 @@ Ian Xiaohei Illustrations 是一个 Codex Skill，用来指导 AI Agent 为中�
 
 ---
 
-## 视觉风格
-
-这个 skill 默认使用 Ian 的“小黑怪诞正文配图”风格：
-
-- 纯白背景，不要纸纹、米色、阴影、渐变
-- 黑色手绘线稿，细线，轻微抖动
-- 大量留白，主体只占画面约 40%-60%
-- 少量红色、橙色、蓝色中文手写批注
-- 一张图只表达一个核心动作、结构、状态或隐喻
-- 小黑必须参与核心动作，不能只是装饰
-- 怪诞、有创意、清爽，但不幼稚、不卖萌
-
----
-
-## 示例效果
-
-### 两个断点
-
-![两个断点](examples/images/01-two-breakpoints.png)
-
-### 按目的分拣
-
-![按目的分拣](examples/images/02-sort-by-purpose.png)
-
-### 一鱼多吃
-
-![一鱼多吃](examples/images/03-one-fish-many-uses.png)
-
-### 承接路径
-
-![承接路径](examples/images/04-handoff-path.png)
-
-### 信息井
-
-![信息井](examples/images/05-information-well.png)
-
-### 想法压机
-
-![想法压机](examples/images/06-idea-press.png)
-
-### 内容发酵
-
-![内容发酵](examples/images/07-content-fermentation.png)
-
-### 信任桥
-
-![信任桥](examples/images/08-trust-bridge.png)
-
-这些图片是风格校准样例，不是构图模板。使用时应该从当前文章重新发明隐喻，不要照抄旧案例的物件和构图。
-
----
-
 ## 安装
 
-克隆仓库：
+克隆本仓库：
 
 ```bash
-git clone https://github.com/helloianneo/ian-xiaohei-illustrations.git
-cd ian-xiaohei-illustrations
+git clone https://github.com/darkhe/kylinwit-illustrations.git
+cd kylinwit-illustrations
 ```
 
 复制 skill 到 Codex skills 目录：
 
 ```bash
 mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
-cp -R ./ian-xiaohei-illustrations "${CODEX_HOME:-$HOME/.codex}/skills/"
+cp -R ./kylinwit-illustrations "${CODEX_HOME:-$HOME/.codex}/skills/"
 ```
 
 安装后，在 Codex 里使用：
 
 ```text
-Use $ian-xiaohei-illustrations 为这篇中文文章设计并生成 5 张小黑怪诞正文配图。
+Use $kylinwit-illustrations 为这篇中文文章设计并生成 5 张山瑞师兄正文配图。
 ```
 
 ---
@@ -137,9 +124,9 @@ Use $ian-xiaohei-illustrations 为这篇中文文章设计并生成 5 张小黑�
 ### 只做配图规划
 
 ```text
-Use $ian-xiaohei-illustrations 先不要生图。
+Use $kylinwit-illustrations 先不要生图。
 请分析下面这篇文章哪里值得配图，输出 5 张左右的 shot list。
-每张图写清楚：放在哪段后、主题、核心意思、结构类型、小黑在做什么、建议中文标注词。
+每张图写清楚：放在哪段后、主题、核心意思、结构类型、山瑞师兄在做什么、建议中文标注词。
 
 <粘贴文章>
 ```
@@ -147,8 +134,8 @@ Use $ian-xiaohei-illustrations 先不要生图。
 ### 直接生成正文配图
 
 ```text
-Use $ian-xiaohei-illustrations 把下面这篇文章生成 4 张小黑怪诞正文配图。
-要求：16:9 横版、纯白背景、黑色手绘线稿、少量红橙蓝中文手写批注。
+Use $kylinwit-illustrations 把下面这篇文章生成 4 张山瑞师兄正文配图。
+要求：16:9 横版、纯白背景、黑色手绘墨线、山瑞师兄清爽平涂点彩、道具纯白黑线、少量克制点缀色。
 
 <粘贴文章>
 ```
@@ -156,14 +143,14 @@ Use $ian-xiaohei-illustrations 把下面这篇文章生成 4 张小黑怪诞正�
 ### 为单个概念生成一张图
 
 ```text
-Use $ian-xiaohei-illustrations 为“信任不是喊出来的，而是一块证据一块证据铺过去”生成一张正文配图。
-画面要怪诞但清爽，小黑必须承担核心动作。
+Use $kylinwit-illustrations 为“信任不是喊出来的，而是一块证据一块证据铺过去的”生成一张正文配图。
+画面保持纯白留白，山瑞师兄必须亲手承担核心动作。
 ```
 
 ### 去掉图里的标题或错误文字
 
 ```text
-Use $ian-xiaohei-illustrations 帮我编辑这张图，去掉左上角的“流程图”标题，其他内容保持不变。
+Use $kylinwit-illustrations 帮我编辑这张图，去掉左上角的“流程图”标题，其他内容保持不变。
 ```
 
 更多示例见 [examples/prompts.md](examples/prompts.md)。
@@ -172,16 +159,16 @@ Use $ian-xiaohei-illustrations 帮我编辑这张图，去掉左上角的“流�
 
 ## 工作流程
 
-这个 skill 的流程是：
+这个 skill 的核心流程是：
 
 1. 读取文章、Markdown、Notion 内容、截图或用户给的主题
 2. 提炼核心观点、认知转折、流程结构和适合视觉化的段落
 3. 先输出 shot list：每张图只选一个认知锚点
 4. 为每张图选择结构类型：Workflow、系统局部、前后对比、角色状态、概念隐喻、方法分层、地图路线或小漫画分镜
-5. 重新发明一个低科技、怪诞但成立的物理隐喻
-6. 让小黑承担核心动作
-7. 每张图单独调用图像模型生成
-8. 按 QA checklist 检查：白底、留白、小黑动作、中文标注、非 PPT 感、非旧案例复刻
+5. 重新发明一个低科技、机智但成立的物理隐喻
+6. 让山瑞师兄亲手承担核心动作
+7. 每张图单独调用图像模型生成（可附带 `assets/examples/01-enough-is-enough.png` 锁定人物与 1A 画风）
+8. 按 QA checklist 检查：纯白底、人物一致、道具纯白黑线、动作参与、中文标注、非 PPT 感、非旧案例复刻
 9. 保存最终 PNG，并报告用途和路径
 
 ---
@@ -194,77 +181,81 @@ Use $ian-xiaohei-illustrations 帮我编辑这张图，去掉左上角的“流�
 ├── LICENSE
 ├── NOTICE.md
 ├── assets/
-│   └── ian-wechat-qr.jpg
+│   └── kylinwit-qrcode.png
 ├── examples/
 │   ├── images/
-│   │   ├── 01-two-breakpoints.png
-│   │   ├── 02-sort-by-purpose.png
-│   │   └── ...
+│   │   ├── 01-enough-is-enough.png
+│   │   ├── 02-verify-the-source.png
+│   │   ├── 03-adjust-daily-load.png
+│   │   └── 04-trust-by-evidence.png
 │   └── prompts.md
-└── ian-xiaohei-illustrations/
+└── kylinwit-illustrations/
     ├── SKILL.md
     ├── agents/
     │   └── openai.yaml
     ├── assets/
     │   └── examples/
+    │       ├── 01-enough-is-enough.png
+    │       ├── 02-verify-the-source.png
+    │       ├── 03-adjust-daily-load.png
+    │       └── 04-trust-by-evidence.png
     └── references/
         ├── style-dna.md
-        ├── xiaohei-ip.md
+        ├── shanrui-ip.md
         ├── composition-patterns.md
         ├── prompt-template.md
         └── qa-checklist.md
 ```
 
-真正需要安装到 Codex 的是子目录：
-
-```text
-ian-xiaohei-illustrations/
-```
-
-根目录的 README、LICENSE、NOTICE 和 examples 是 GitHub 分享文档。
+真正需要安装到 Agent 的是 Skill 子目录 `kylinwit-illustrations/`。根目录的 `README.md`、`LICENSE`、`NOTICE.md` 和 `examples/` 是仓库说明与示例文档。
 
 ---
 
 ## 注意事项
 
-- 图片里的中文文字越短越稳定。
+- 图片里的中文文字越短越稳定，一般控制在 2–6 处短词。
 - 每张图只讲一个核心结构，不要把文章做成说明书。
-- 小黑必须承担核心动作；如果去掉小黑画面仍然完全成立，说明小黑太装饰了。
-- 示例图只用于校准线条密度、留白、颜色克制和小黑参与方式，不要复刻构图。
-- AI 图像模型可能出现错字、幻觉标签、风格漂移或多余标题，生成后需要检查。
-- 如果中文错字严重，优先减少标注词并重生成。
+- 山瑞师兄必须承担核心动作；如果擦掉人物画面仍然完全成立，说明他只是装饰。
+- 概念道具坚持纯白黑线 + 极克制功能色，不要涂满杂乱彩色。
+- 示例图只用于校准人物形象、1A 画风、线条密度和留白比例，不要复刻构图。
+- AI 图像模型可能出现人物走形、错字、幻觉标签或多余标题，生成后需按 QA 清单检查。
 
 ---
 
-## 相关项目
+## 定制进度（Roadmap）
 
-- [Ian Handdrawn PPT](https://github.com/helloianneo/ian-handdrawn-ppt) — 中文手绘技术 PPT-style 页面图生成 Skill
-- [Awesome Claude Code Skills](https://github.com/helloianneo/awesome-claude-code-skills) — Claude Code Skills / Agents / Plugins 精选合集
-- [Obsidian + Claude AI Second Brain](https://github.com/helloianneo/obsidian-ai-second-brain) — Obsidian + Claude AI 个人知识库搭建指南
+- [x] Fork 并同步上游 `helloianneo/ian-xiaohei-illustrations` 仓库基线
+- [x] 将 Skill 目录与调用名迁移为 `kylinwit-illustrations`
+- [x] 定义 KylinWit 专属 IP「山瑞师兄」与 1A 清爽编辑点彩风格 DNA
+- [x] 生成并替换为 4 张「山瑞师兄」1A 校准示例图与 Prompt 样例
+- [ ] 按需同步上游工作流改进并持续扩展多题材示例库
 
 ---
 
-## 关于作者
+## 联系与关注
 
-**Ian (伊恩)** — 产品设计师 / AI Builder
-
-GitHub 万星、Dribbble 万粉，用 AI 做好玩的东西，探索 AI + 自由。
-
-- 网站：[ianneo.xyz](https://www.ianneo.xyz)
-- X/Twitter：[@ianneo_ai](https://x.com/ianneo_ai)
-- GitHub：[helloianneo](https://github.com/helloianneo)
-- Indie Builders 社群：[ianneo.xyz/ib](https://ianneo.xyz/ib)
-
-交流合作加我微信，备注来意：
+扫码关注 / 交流：
 
 <p>
-  <img src="assets/ian-wechat-qr.jpg" alt="Ian 微信二维码" width="120">
+  <img src="assets/kylinwit-qrcode.png" alt="KylinWit 二维码" width="160">
 </p>
 
-扫不了就搜微信号 `ianneoxyz`。
+---
+
+## 致谢与来源（Attribution）
+
+本项目由 [darkhe](https://github.com/darkhe) 维护，Fork 并二次定制自 **Ian (伊恩)** 创作的开源项目 [helloianneo/ian-xiaohei-illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations)。
+
+本仓库沿用并改编了原项目的文章配图工作流与 Skill 组织架构，同时已将视觉 IP、风格 DNA 与内置校准示例图全面替换为 KylinWit 专属的「山瑞师兄」与 1A 清爽编辑点彩体系。关于原项目版权与署名说明详见 [NOTICE.md](NOTICE.md)。
+
+原作者链接：
+
+- GitHub：[helloianneo](https://github.com/helloianneo)
+- Website：[ianneo.xyz](https://www.ianneo.xyz)
+- X/Twitter：[@ianneo_ai](https://x.com/ianneo_ai)
 
 ---
 
 ## License
 
-MIT License. See [LICENSE](LICENSE).
+MIT License. See [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md).
