@@ -1,8 +1,8 @@
 # KylinWit Illustrations
 
-> 基于 [Ian Xiaohei Illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations) 工作流体系定制的 **KylinWit 中文正文配图 Skill**——以专属 IP **「山瑞师兄」** 为主角，把文章里的判断、取舍、流程、节律与隐喻，变成一张张纯白底、清爽利落、有记忆点的 2D 手绘编辑插画。
+> 基于 [Ian Xiaohei Illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations) 工作流体系定制的 **KylinWit 文章配图与头图 Skill**——以专属 IP **「山瑞师兄」** 为主角，一站式生成全平台文章头图/封面与正文配图，把文章里的判断、取舍、流程、节律与隐喻，变成一张张纯白底、清爽利落、有记忆点的 2D 手绘编辑插画。
 >
-> 16:9 默认（支持多比例） | 山瑞师兄 IP | 纯白编辑点彩（1A 风格） | 道具纯白黑线 | AI Agent Skill
+> 正文配图 + 全平台头图封面 | 山瑞师兄 IP | 纯白编辑点彩（1A 风格） | 道具纯白黑线 | AI Agent Skill
 
 ---
 
@@ -61,6 +61,16 @@
 
 ![一团乱麻先抽一根](kylinwit-illustrations/assets/examples/06-pull-one-thread.png)
 
+### 头图 / 封面示例（全平台安全区 + 1A 杂志编辑感）
+
+- **公众号头条封面（`2.35:1` 纯图无字版，核心视觉锁在中央 `1:1` 转发安全区）**：
+
+![公众号 2.35:1 头图封面](kylinwit-illustrations/assets/examples/cover-01-wechat-banner.png)
+
+- **小红书竖版首图（`3:4` 编辑大标题版，上区手写粗墨标题 + 下区大隐喻）**：
+
+![小红书 3:4 竖版封面](kylinwit-illustrations/assets/examples/cover-02-xhs-vertical.png)
+
 这些图片仅作画风与人物校准样例，不是构图模板。实际使用时应从当前文章重新发明物理隐喻，不要照抄已有案例的物件和构图。
 
 ---
@@ -89,9 +99,9 @@
 
 默认输出：
 
-- `16:9` 横版正文配图（也可按需指定 `2.35:1` 公众号封面、`3:4` 小红书竖图或 `1:1` 方图）
-- 一篇文章的 4–8 张 shot list（含站位朝向、身体姿态、物理隐喻、功能色与短标注）
-- 最终 PNG 图片，保存到你的项目目录 `<workspace>/assets/<article-slug>-illustrations/`
+- **正文配图**：默认 `16:9` 横版正文配图（一篇文章 4–8 张，含站位朝向、身体姿态、物理隐喻、功能色与短标注）
+- **全平台头图 / 封面**：支持公众号头条 `2.35:1`（中央 `1:1` 安全区）、公众号次条/卡片 `1:1`、博客/Notion/B站 `16:9`、小红书 `3:4`、GitHub Banner `2:1`、短视频 `9:16`（中段 `3:4` 安全区），支持**纯图无字版**与**极简手写大标题版**
+- 最终 PNG 图片，保存到你的项目目录 `<workspace>/assets/<article-slug>-illustrations/`（头图命名 `00-cover-<platform>.png`）
 - 若当前 Agent 环境无内置生图工具，则自动降级输出完整 Shot List + 可直接复制的单张生图 Prompt 与参考图路径
 
 默认不输出：
@@ -209,11 +219,14 @@ Use $kylinwit-illustrations 帮我编辑这张图，去掉左上角的“流程�
     │       ├── 03-sleep-debt.png
     │       ├── 04-trust-by-evidence.png
     │       ├── 05-overprepared-doorway.png
-    │       └── 06-pull-one-thread.png
+    │       ├── 06-pull-one-thread.png
+    │       ├── cover-01-wechat-banner.png
+    │       └── cover-02-xhs-vertical.png
     └── references/
         ├── style-dna.md
         ├── shanrui-ip.md
         ├── composition-patterns.md
+        ├── cover-patterns.md
         ├── prompt-template.md
         └── qa-checklist.md
 ```
@@ -239,6 +252,7 @@ Use $kylinwit-illustrations 帮我编辑这张图，去掉左上角的“流程�
 - [x] 定义 KylinWit 专属 IP「山瑞师兄」与 1A 清爽编辑点彩风格 DNA
 - [x] 完成红队验收，修复提示词防泄漏、多人配角、多比例/双语与 1A 穿搭一致性规范
 - [x] 升级并精修 6 张「山瑞师兄」1A 黄金校准样片，消除重复二进制冗余
+- [x] 新增全平台「头图 / 封面模式」（`cover-patterns.md` + 公众号 `2.35:1` & 小红书 `3:4` 样图）
 - [ ] 按需同步上游工作流改进并持续扩展实战示例库
 
 ---

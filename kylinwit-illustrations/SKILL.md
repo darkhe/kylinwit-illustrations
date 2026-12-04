@@ -1,13 +1,19 @@
 ---
 name: kylinwit-illustrations
-description: 为中文或中英双语文章、博客、公众号、Notion 文档、方法论与产品/健康洞察生成「山瑞师兄」1A 清爽白底编辑点彩风格正文配图（支持配图规划 shot list、单张生图、去标题/改图）。Use for editorial article illustrations, shot lists, visual metaphors, and hand-drawn spot-color illustrations. 不用于 Mermaid/SVG 架构图、正式流程图、PPT 课件、3D 商业海报或纯文字大纲。
+description: 为中文或中英双语文章、博客、公众号、小红书、Notion 文档与 GitHub 项目生成「山瑞师兄」1A 清爽白底编辑点彩风格的正文配图与全平台文章头图/封面（支持配图规划 shot list、单张/批量正文配图、公众号 2.35:1 / 小红书 3:4 / 博客 16:9 / GitHub 2:1 / 视频 9:16 头图封面、去标题/改图）。Use for editorial article illustrations, cover/header images, banner graphics, shot lists, and hand-drawn spot-color visual metaphors. 不用于 Mermaid/SVG 架构图、正式流程图、PPT 课件、3D 商业海报或纯文字大纲。
 ---
 
-# KylinWit 正文配图（山瑞师兄）
+# KylinWit 文章配图与头图（山瑞师兄）
 
 ## 核心定位
 
-为中文及双语文章设计和生成正文配图（默认 **16:9 横版**，也可按用户需求适配 `2.35:1` 公众号封面、`3:4` 小红书竖图或 `1:1` 方图）。目标不是做 3D 渲染、PPT 信息图、商业矢量或可爱 Q 版卡通，而是把文章里的关键判断、取舍、流程、平衡或隐喻，变成一张**纯白底、清爽利落、带松弛冷幽默与东方现代书卷气的 2D 手绘编辑插画**。
+为中文及双语文章一站式设计和生成**正文配图**与**全平台头图/封面**（支持公众号头条 `2.35:1`、公众号次条/卡片 `1:1`、博客/Notion/B站 `16:9`、小红书 `3:4`、GitHub Banner `2:1`、短视频 `9:16`）。目标不是做 3D 渲染、PPT 信息图、商业大字报或可爱 Q 版卡通，而是用同一套**纯白底、清爽利落、东方现代书卷气的 2D 手绘编辑点彩风格（1A）**，让封面与正文视觉 100% 统一。
+
+### 两种任务模式自动分流
+
+- **正文配图模式（默认）**：默认 `16:9` 横版、严禁主标题、每张只讲一个局部认知动作、配 2–6 处短手写批注。
+- **头图 / 封面模式**（当用户提到「头图 / 封面 / Banner / 首图 / 公众号封面 / 小红书封面 / GitHub 头图」时启用）：读取 `<skill-dir>/references/cover-patterns.md`，按目标平台锁死安全区，用单一放大核心隐喻概括全文母题，并按需选择**纯图无字版**或**醒目短手写大标题（4–10 字）**。
+- **组合交付**：用户要求「1 张头图 + N 张正文配图」时，先在同一个 Shot List 里同时列出 `00-cover` 与 `01..N` 正文配图，确保头图与正文隐喻不撞车、风格完全连贯。
 
 默认视觉 IP 是**「山瑞师兄」**：约 4 头身 2D 编辑插画比例，上翘黑色短发、清朗自然的眉眼、细小胡子与尖尖山羊胡、浅米白交领中式开衫道袍（仅领边与袖口为朱砂红 `#D94E34` 滚边，**前下摆保持素米白**）、深炭黑束脚裤与浅米白运动鞋（带小块朱砂红鞋跟）。他像做事途中被随手抓拍的实干家，神态顺着动作自然流露，姿态富有真实重心与变化，绝不站在角落摆拍当装饰。
 
@@ -18,6 +24,7 @@ description: 为中文或中英双语文章、博客、公众号、Notion 文档
 - `<skill-dir>/references/style-dna.md`：风格 DNA（1A 纯白编辑点彩规范）、功能色体系、留白边距、多比例与双语规则。
 - `<skill-dir>/references/shanrui-ip.md`：山瑞师兄 IP 外形锁定、自然神态、姿态变化与多人场景配角规则。
 - `<skill-dir>/references/composition-patterns.md`：结构类型、多图轮换机制、原创隐喻方法与反复刻规则。
+- `<skill-dir>/references/cover-patterns.md`：全平台头图/封面尺寸安全区、有字/无字封面排版与专用 Prompt 模板（做头图/封面时必读）。
 - `<skill-dir>/references/prompt-template.md`：无泄漏单张生图提示词模板、参考图隔离指令与改图模板。
 - `<skill-dir>/references/qa-checklist.md`：生成后质检清单与迭代方法。
 - `<skill-dir>/assets/examples/`：仅作低频画风与人物一致性校准，严禁照抄旧案例的构图与物件。
@@ -78,9 +85,10 @@ description: 为中文或中英双语文章、博客、公众号、Notion 文档
 <workspace>/assets/<article-slug>-illustrations/
 ```
 
-按顺序命名：
+按顺序命名（如有头图则用 `00-cover-<platform>.png` 排在最前）：
 
 ```text
+00-cover-wechat.png
 01-topic-name.png
 02-topic-name.png
 ```

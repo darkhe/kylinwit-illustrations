@@ -1,6 +1,6 @@
 interface:
-  display_name: "KylinWit 山瑞师兄配图"
-  short_description: "用「山瑞师兄」2D 清爽白底编辑点彩风格，为中文及双语文章生成正文配图"
-  default_prompt: "Use $kylinwit-illustrations 为这篇中文文章设计并生成几张山瑞师兄风格的 1A 正文配图。"
+  display_name: "KylinWit 山瑞师兄配图与头图"
+  short_description: "用「山瑞师兄」2D 清爽白底编辑点彩风格，一站式生成全平台文章头图/封面与正文配图"
+  default_prompt: "Use $kylinwit-illustrations 为这篇中文文章设计并生成 1 张封面头图和几张山瑞师兄风格的 1A 正文配图。"
 policy:
   allow_implicit_invocation: true
