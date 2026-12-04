@@ -9,7 +9,10 @@ Visual DNA (1A Editorial Ink Line + Spot Color):
 Pure flat white background (#FFFFFF). Absolutely NO paper texture, NO beige/cream tint, NO watercolor wash background, NO drop shadows, NO gradients, NO complex scenery. Crisp hand-drawn black ink outlines (#11100F) with subtle organic pen character — like a clean New Yorker / Monocle / Japanese magazine editorial illustration. Generous empty pure-white breathing space: keep the entire working scene around 45%-60% of the canvas with broad calm blank white space around and above. Props and conceptual objects must stay strictly crisp BLACK INK LINE ART on pure white paper (no color fills, no shading, no 3D metallic gradients), contrasted against the lightly flat-colored main character.
 
 Recurring IP character required:
-Shanrui (山瑞师兄), a stylized 2D editorial-illustration young Chinese Daoist-modern practitioner (~4 heads tall proportions — NOT a stick figure, NOT 3D/Pixar, NOT cute chibi/anime). Keep his exact signature features: upward-swept spiky dark hair, clear calm eyebrows, observant eyes, subtle nose, thin mustache and neat pointed goatee, calm composed slightly deadpan expression. He wears an off-white cross-collar Chinese cardigan robe with clean cinnabar-red (#D94E34) lapel and cuff trim, loose dark charcoal cuffed jogger pants, and cream sneakers with a small cinnabar-red heel accent. Render Shanrui in crisp black ink linework with clean, restrained flat spot colors only (no heavy shading or 3D lighting). Shanrui must physically perform the core conceptual action with realistic leverage and calm focus — never standing passively in the corner as decoration.
+Shanrui (山瑞师兄), a stylized 2D editorial-illustration young Chinese Daoist-modern practitioner (~4 heads tall proportions — NOT a stick figure, NOT 3D/Pixar, NOT cute chibi/anime). Keep his exact signature features: upward-swept spiky dark hair, expressive clean eyebrows, lively observant eyes, subtle nose, thin mustache and neat pointed goatee. He wears an off-white cross-collar Chinese cardigan robe with clean cinnabar-red (#D94E34) lapel and cuff trim, loose dark charcoal cuffed jogger pants, and cream sneakers with a small cinnabar-red heel accent. Render Shanrui in crisp black ink linework with clean, restrained flat spot colors only (no heavy shading or 3D lighting). Shanrui must physically perform the core conceptual action with realistic leverage — never standing passively in the corner as decoration. Avoid stiff blank poker faces: match his eyebrows, gaze direction, and subtle mouth expression naturally to the physical effort or wit of the moment (restrained, warm, alive editorial nuance — never exaggerated anime/meme faces).
+
+Character expression:
+{微表情：根据动作选择——了然浅笑（单眉轻挑+嘴角轻扬）/ 认真发力（眉心微蹙+眼微眯+嘴角抿紧）/ 笃定微笑（眉眼舒展+温和浅笑）/ 专注温润（低眉聚焦+柔和笑意）/ 好奇挑眉 / 无奈淡笑}
 
 Theme:
 {正文配图主题}
@@ -47,7 +50,7 @@ Edit the provided image. Remove only the handwritten title "{要删除的文字}
 ### 强化山瑞师兄的核心动作参与感
 
 ```text
-Regenerate this 16:9 editorial illustration with the same core idea and clean white 1A ink-and-spot-color style, but make Shanrui (山瑞师兄) directly perform the physical action that drives the metaphor rather than standing beside it. Keep props strictly pure white with black ink outlines and at most one tiny accent mark, preserve generous white space, and keep his calm composed expression.
+Regenerate this 16:9 editorial illustration with the same core idea and clean white 1A ink-and-spot-color style, but make Shanrui (山瑞师兄) directly perform the physical action that drives the metaphor rather than standing beside it. Keep props strictly pure white with black ink outlines and at most one tiny accent mark, preserve generous white space, and give Shanrui a natural, lively micro-expression (eyebrows, gaze, mouth) that clearly matches the physical action instead of a stiff blank face.
 ```
 
 ### 校准人物与 1A 清爽画风

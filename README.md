@@ -35,23 +35,31 @@
 
 ## 示例效果（山瑞师兄 · 1A 校准样片）
 
-以下 4 张样片分别覆盖「产品取舍」「AI 溯源」「系统平衡」「信任建立」四类常见中文文章题材，用于校准画风、人物一致性、线条密度与功能色克制：
+以下 6 张样片分别覆盖「产品取舍」「AI 溯源」「系统平衡」「信任建立」「信息筛选」「排查卡点」六类高频中文文章题材，完整示范 3 种山瑞功能色（朱砂 / 玉石绿 / 晴空青）与 6 种动作联动微表情（了然浅笑 / 认真发力 / 笃定微笑 / 专注温润 / 无奈淡笑 / 好奇挑眉）：
 
-### 01 · 够用就好（产品取舍）
+### 01 · 够用就好（产品取舍 · 了然浅笑）
 
 ![够用就好](examples/images/01-enough-is-enough.png)
 
-### 02 · 溯源核对（AI 工作流）
+### 02 · 溯源核对（AI 工作流 · 认真发力）
 
 ![溯源核对](examples/images/02-verify-the-source.png)
 
-### 03 · 调节用力（健康与系统平衡）
+### 03 · 调节用力（健康与系统平衡 · 笃定微笑）
 
 ![调节用力](examples/images/03-adjust-daily-load.png)
 
-### 04 · 证据铺桥（信任建立与方法论）
+### 04 · 证据铺桥（信任建立与方法论 · 专注温润）
 
 ![证据铺桥](examples/images/04-trust-by-evidence.png)
+
+### 05 · 过滤噪音（信息过载与筛选 · 无奈淡笑）
+
+![过滤噪音](examples/images/05-filter-the-noise.png)
+
+### 06 · 排查卡点（效率诊断与瓶颈 · 好奇挑眉）
+
+![排查卡点](examples/images/06-find-the-bottleneck.png)
 
 这些图片仅作画风与人物校准样例，不是构图模板。实际使用时应从当前文章重新发明物理隐喻，不要照抄已有案例的物件和构图。
 
@@ -187,7 +195,9 @@ Use $kylinwit-illustrations 帮我编辑这张图，去掉左上角的“流程�
 │   │   ├── 01-enough-is-enough.png
 │   │   ├── 02-verify-the-source.png
 │   │   ├── 03-adjust-daily-load.png
-│   │   └── 04-trust-by-evidence.png
+│   │   ├── 04-trust-by-evidence.png
+│   │   ├── 05-filter-the-noise.png
+│   │   └── 06-find-the-bottleneck.png
 │   └── prompts.md
 └── kylinwit-illustrations/
     ├── SKILL.md
@@ -198,7 +208,9 @@ Use $kylinwit-illustrations 帮我编辑这张图，去掉左上角的“流程�
     │       ├── 01-enough-is-enough.png
     │       ├── 02-verify-the-source.png
     │       ├── 03-adjust-daily-load.png
-    │       └── 04-trust-by-evidence.png
+    │       ├── 04-trust-by-evidence.png
+    │       ├── 05-filter-the-noise.png
+    │       └── 06-find-the-bottleneck.png
     └── references/
         ├── style-dna.md
         ├── shanrui-ip.md
@@ -227,7 +239,7 @@ Use $kylinwit-illustrations 帮我编辑这张图，去掉左上角的“流程�
 - [x] Fork 并同步上游 `helloianneo/ian-xiaohei-illustrations` 仓库基线
 - [x] 将 Skill 目录与调用名迁移为 `kylinwit-illustrations`
 - [x] 定义 KylinWit 专属 IP「山瑞师兄」与 1A 清爽编辑点彩风格 DNA
-- [x] 生成并替换为 4 张「山瑞师兄」1A 校准示例图与 Prompt 样例
+- [x] 生成并替换为 6 张「山瑞师兄」1A 校准示例图（覆盖 6 种微表情）与 Prompt 样例
 - [ ] 按需同步上游工作流改进并持续扩展多题材示例库
 
 ---
