@@ -102,7 +102,9 @@
 
 ---
 
-## 安装
+## 安装与日常使用
+
+> 想看 **Codex、WorkBuddy、Antigravity、Claude Code** 从安装到日常写文配图的完整保姆级操作手册，直接查看 **[USAGE.md](USAGE.md)**。
 
 克隆本仓库：
 
@@ -124,9 +126,13 @@ cp -R ./kylinwit-illustrations "${CODEX_HOME:-$HOME/.codex}/skills/"
 Use $kylinwit-illustrations 为这篇中文文章设计并生成 5 张山瑞师兄正文配图。
 ```
 
-### Claude Code / Antigravity / 通用 Agent
+### WorkBuddy / Claude Code / Antigravity
 
 ```bash
+# WorkBuddy（也可在客户端「技能 -> 上传技能」直接导入 ./kylinwit-illustrations）
+mkdir -p ~/.workbuddy/skills
+cp -R ./kylinwit-illustrations ~/.workbuddy/skills/
+
 # Claude Code
 mkdir -p ~/.claude/skills
 cp -R ./kylinwit-illustrations ~/.claude/skills/
@@ -136,7 +142,7 @@ mkdir -p ~/.agents/skills
 cp -R ./kylinwit-illustrations ~/.agents/skills/
 ```
 
-安装后直接对 Agent 说明「使用 `kylinwit-illustrations` 为这篇文章规划/生成正文配图」即可。
+安装后直接对 Agent 说明「使用 `kylinwit-illustrations` 为这篇文章规划/生成正文配图」即可，详细话术见 [USAGE.md](USAGE.md)。
 
 ---
 
@@ -185,6 +191,7 @@ Use $kylinwit-illustrations 帮我编辑这张图，去掉左上角的“流程�
 ```text
 .
 ├── README.md
+├── USAGE.md
 ├── LICENSE
 ├── NOTICE.md
 ├── assets/
