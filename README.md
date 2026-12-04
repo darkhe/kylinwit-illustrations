@@ -1,18 +1,18 @@
 # KylinWit Illustrations
 
-> 基于 [Ian Xiaohei Illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations) 工作流体系定制的 **KylinWit 中文正文配图 Skill**——以专属 IP **「山瑞师兄」** 为主角，把文章里的判断、取舍、流程、平衡与隐喻，变成一张张纯白底、清爽利落、有记忆点的 2D 手绘编辑插画。
+> 基于 [Ian Xiaohei Illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations) 工作流体系定制的 **KylinWit 中文正文配图 Skill**——以专属 IP **「山瑞师兄」** 为主角，把文章里的判断、取舍、流程、节律与隐喻，变成一张张纯白底、清爽利落、有记忆点的 2D 手绘编辑插画。
 >
-> 16:9 横版 | 山瑞师兄 IP | 纯白编辑点彩（1A 风格） | 道具纯白黑线 | AI Agent Skill
+> 16:9 默认（支持多比例） | 山瑞师兄 IP | 纯白编辑点彩（1A 风格） | 道具纯白黑线 | AI Agent Skill
 
 ---
 
 ## 这个仓库是什么？
 
-**KylinWit Illustrations**（`darkhe/kylinwit-illustrations`）是一个 AI Agent Skill，用来指导 Codex 及其他支持 `SKILL.md` 的 Agent 为中文文章、公众号、博客、Notion 文档和方法论内容生成正文配图。
+**KylinWit Illustrations**（`darkhe/kylinwit-illustrations`）是一个 AI Agent Skill，用来指导 Codex、Claude Code、Antigravity 及其他支持 `SKILL.md` 的 Agent，为中文及双语文章、公众号、博客、Notion 文档和方法论内容生成正文配图。
 
-它不是通用插画 prompt，也不是 PPT 信息图模板。它的核心目标是：先理解文章里的认知锚点，再把其中一个判断、取舍、流程、平衡或隐喻，变成一张清爽、克制、有辨识度的 16:9 手绘解释图。
+它不是通用插画 prompt，也不是 PPT 信息图模板。它的核心目标是：先理解文章里的认知锚点，再把其中一个判断、取舍、流程、平衡或隐喻，变成一张清爽、克制、有辨识度的 2D 手绘解释图。
 
-专属视觉 IP 是 **「山瑞师兄」**：2D 轻手绘编辑点彩形象——刺猬感上翘黑色短发、清朗眉眼、细小胡子与尖山羊胡、浅米白交领中式道袍配朱砂红领边袖口、深炭黑束脚裤与运动鞋。他不是角落摆拍的吉祥物，而是亲手蹲下来折回多余功能、拉开巨型原稿核对原句、推近杠杆恢复平衡、逐块铺出信任之桥的冷静实干家。
+专属视觉 IP 是 **「山瑞师兄」**：约 4 头身 2D 编辑插画形象——向上微翘露耳黑色短发、清朗自然的眉眼、细小胡子与尖山羊胡、浅米白交领中式开衫道袍（仅领边与袖口为朱砂红 `#D94E34` 滚边，前下摆保持素米白）、深炭黑束脚裤与浅米白运动鞋（朱砂红鞋跟）。他像做事途中被随手抓拍的实干家，神态顺着动作自然流露，身体姿态富有真实重心与变化，绝不是站在角落摆拍的装饰。
 
 一句话：**让 AI 不只是“配一张图”，而是让山瑞师兄把文章里的关键认知动作演给你看。**
 
@@ -20,46 +20,46 @@
 
 ## 视觉风格（1A 清爽白底编辑点彩版）
 
-- **纯白画布**：纯平白底（`#FFFFFF`），不要米色纸纹、暖灰、阴影、渐变
+- **纯白画布与大留白**：纯平白底（`#FFFFFF`），不要米色纸纹、暖灰、阴影、渐变；场景占画面约 **45%–60%**，四周保留约 **15%–20%** 纯白呼吸边距
 - **人物与道具的清爽分工**：
-  - **山瑞师兄**：干净 2D 墨线 + 清爽平涂轻点彩（约 4 头身编辑插画比例），成为画面唯一视觉锚点
-  - **概念道具**：严格保持**纯白底 + 利落黑色手绘墨线（`#11100F`）**，不厚涂、不加 3D 金属渐变，阅读极度清爽
-- **克制的山瑞功能色**（道具上默认只启用 0–1 种功能色）：
-  - **朱砂** `#D94E34` / `#FF5A36`：关键点、卡点、核对标记（与山瑞师兄领边呼应）
-  - **玉石绿** `#00A86B`：已发生的有效变化、达成平衡、校准刻线
-  - **晴空青** `#43C6F3`：反馈回路、参照线、衔接提示
-- **大量留白与极简批注**：主体场景占画面约 45%–60%，配 2–6 处墨黑短手写中文批注
-- **一张图只讲一个核心隐喻**：山瑞师兄必须亲手承担核心动作，沉稳冷幽默，不卖萌、不 PPT
+  - **山瑞师兄**：干净 2D 墨线 + 清爽平涂轻点彩，成为画面唯一视觉锚点
+  - **概念道具与配角**：严格保持**纯白底 + 利落黑色手绘墨线（`#11100F`）**，不填底色、不加 3D 金属渐变，阅读极度清爽
+- **克制的山瑞功能色**（道具上默认只启用 0–1 种功能色，确有双层对比时最多 2 种）：
+  - **朱砂** `#D94E34`：关键点、卡点、裂缝与核对标记（与山瑞师兄领边呼应）
+  - **玉石绿** `#00A86B`：已发生的有效变化、清晰产出、达成平衡
+  - **晴空青** `#43C6F3`：衔接虚线、系统反馈与参照标记
+- **短手写标注**：2–6 处墨黑短手写词（支持中文与双语技术词），不画指引弯线，不写左上角类型标题
+- **自然抓拍与姿态错开**：连排多图主动轮换站位（左/中/右）、朝向与姿势（蹲、跪、盘腿坐、后仰、跨步），拒绝僵硬站直摆笑
 
 ---
 
-## 示例效果（山瑞师兄 · 1A 校准样片）
+## 示例效果（山瑞师兄 · 1A 黄金 6 张校准样片）
 
-以下 6 张样片分别覆盖「产品取舍」「AI 溯源」「系统平衡」「信任建立」「信息筛选」「排查卡点」六类高频中文文章题材，用于校准 1A 画风、人物一致性、姿态变化与 3 种山瑞功能色（朱砂 / 玉石绿 / 晴空青）的克制用法：
+以下 6 张样片分别覆盖「产品取舍」「AI 溯源」「健康节律」「信任建立」「商业行动」「拆解复杂」六类高频中文文章题材，涵盖左右朝向、多种重心姿态以及朱砂 / 玉石绿 / 晴空青三类功能色：
 
 ### 01 · 够用就好（产品取舍）
 
-![够用就好](examples/images/01-enough-is-enough.png)
+![够用就好](kylinwit-illustrations/assets/examples/01-enough-is-enough.png)
 
 ### 02 · 溯源核对（AI 工作流）
 
-![溯源核对](examples/images/02-verify-the-source.png)
+![溯源核对](kylinwit-illustrations/assets/examples/02-verify-the-source.png)
 
-### 03 · 调节用力（健康与系统平衡）
+### 03 · 平时透支与周末补觉（健康与节律）
 
-![调节用力](examples/images/03-adjust-daily-load.png)
+![平时透支与周末补觉](kylinwit-illustrations/assets/examples/03-sleep-debt.png)
 
 ### 04 · 证据铺桥（信任建立与方法论）
 
-![证据铺桥](examples/images/04-trust-by-evidence.png)
+![证据铺桥](kylinwit-illustrations/assets/examples/04-trust-by-evidence.png)
 
-### 05 · 过滤噪音（信息过载与筛选）
+### 05 · 准备万全却出不了门（商业行动与完美主义）
 
-![过滤噪音](examples/images/05-filter-the-noise.png)
+![准备万全却出不了门](kylinwit-illustrations/assets/examples/05-overprepared-doorway.png)
 
-### 06 · 排查卡点（效率诊断与瓶颈）
+### 06 · 一团乱麻先抽一根（拆解复杂问题）
 
-![排查卡点](examples/images/06-find-the-bottleneck.png)
+![一团乱麻先抽一根](kylinwit-illustrations/assets/examples/06-pull-one-thread.png)
 
 这些图片仅作画风与人物校准样例，不是构图模板。实际使用时应从当前文章重新发明物理隐喻，不要照抄已有案例的物件和构图。
 
@@ -69,11 +69,11 @@
 
 特别适合：
 
-- 写中文文章、博客、公众号、Notion 文档，需要正文配图和文章插图的人
+- 写中文或双语文章、博客、公众号、Notion 文档，需要正文配图和文章插图的人
 - 做 AI 工作流、产品思考、一人公司、方法论、健康与生活洞察内容的人
 - 想把抽象判断画成具体、机智、低科技物理隐喻的人
 - 想要一种比 PPT 信息图更轻、比火柴人更有质感、兼具东方现代书卷气的固定视觉语言的人
-- 使用 Codex 或其他支持 `SKILL.md` 的 AI Agent 做内容生产的人
+- 使用 Codex、Claude Code、Antigravity 或其他支持 `SKILL.md` 的 AI Agent 做内容生产的人
 
 不适合：
 
@@ -89,17 +89,16 @@
 
 默认输出：
 
-- 16:9 横版正文配图
-- 一篇文章的 4–8 张 shot list
-- 每张图的主题、核心意思、结构类型、山瑞师兄动作和中文标注建议
-- 最终 PNG 图片，保存到 workspace 的 `assets/<article-slug>-illustrations/`
+- `16:9` 横版正文配图（也可按需指定 `2.35:1` 公众号封面、`3:4` 小红书竖图或 `1:1` 方图）
+- 一篇文章的 4–8 张 shot list（含站位朝向、身体姿态、物理隐喻、功能色与短标注）
+- 最终 PNG 图片，保存到你的项目目录 `<workspace>/assets/<article-slug>-illustrations/`
+- 若当前 Agent 环境无内置生图工具，则自动降级输出完整 Shot List + 可直接复制的单张生图 Prompt 与参考图路径
 
 默认不输出：
 
 - PPTX / PDF / Keynote
-- SVG / HTML / Canvas 可编辑图
-- 商业海报或封面 KV
-- 大段文字型信息图
+- SVG / Mermaid / HTML 可编辑架构图
+- 商业海报或大段文字型信息图
 
 ---
 
@@ -112,18 +111,41 @@ git clone https://github.com/darkhe/kylinwit-illustrations.git
 cd kylinwit-illustrations
 ```
 
-复制 skill 到 Codex skills 目录：
+### Codex
 
 ```bash
 mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
 cp -R ./kylinwit-illustrations "${CODEX_HOME:-$HOME/.codex}/skills/"
 ```
 
-安装后，在 Codex 里使用：
+安装后在 Codex 中调用：
 
 ```text
 Use $kylinwit-illustrations 为这篇中文文章设计并生成 5 张山瑞师兄正文配图。
 ```
+
+### Claude Code / Antigravity / 通用 Agent
+
+```bash
+# Claude Code
+mkdir -p ~/.claude/skills
+cp -R ./kylinwit-illustrations ~/.claude/skills/
+
+# 通用 Agent Skills 目录（如 Antigravity）
+mkdir -p ~/.agents/skills
+cp -R ./kylinwit-illustrations ~/.agents/skills/
+```
+
+安装后直接对 Agent 说明「使用 `kylinwit-illustrations` 为这篇文章规划/生成正文配图」即可。
+
+---
+
+## 生图模型与人物一致性建议
+
+- **中文手写标注兼容性**：本 Skill 依赖模型稳定渲染少量中文手写字，推荐使用中文排版能力强的生图模型（如 **Gemini Image / GPT-Image-1 / Seedream / Qwen-Image**）；DALL·E 3、原生 SDXL 等弱中文字体模型容易出现乱码。
+- **人物一致性最佳实践**：
+  - **支持参考图模式（推荐）**：生成每张图时附带 `kylinwit-illustrations/assets/examples/01-enough-is-enough.png` 锁定山瑞师兄长相、1A 素白下摆道袍与笔触，并在 Prompt 中保留参考图隔离指令（只取人物和画风，忽略参考图道具与站位）。
+  - **纯文生图模式**：直接使用 `prompt-template.md` 里的完整不变特征描述，如工具支持图生图续画，可将本篇第 1 张满意成图作为后续几张的人物锚点。
 
 ---
 
@@ -134,7 +156,7 @@ Use $kylinwit-illustrations 为这篇中文文章设计并生成 5 张山瑞师�
 ```text
 Use $kylinwit-illustrations 先不要生图。
 请分析下面这篇文章哪里值得配图，输出 5 张左右的 shot list。
-每张图写清楚：放在哪段后、主题、核心意思、结构类型、山瑞师兄在做什么、建议中文标注词。
+每张图写清楚：放在哪段后、主题、核心意思、结构类型、站位与朝向、山瑞师兄的姿态动作、建议中文标注词。
 
 <粘贴文章>
 ```
@@ -143,41 +165,18 @@ Use $kylinwit-illustrations 先不要生图。
 
 ```text
 Use $kylinwit-illustrations 把下面这篇文章生成 4 张山瑞师兄正文配图。
-要求：16:9 横版、纯白背景、黑色手绘墨线、山瑞师兄清爽平涂点彩、道具纯白黑线、少量克制点缀色。
+要求：16:9 横版、纯白背景大留白、黑色手绘墨线、山瑞师兄清爽平涂点彩、道具纯白黑线、少量克制点缀色。
 
 <粘贴文章>
 ```
 
-### 为单个概念生成一张图
-
-```text
-Use $kylinwit-illustrations 为“信任不是喊出来的，而是一块证据一块证据铺过去的”生成一张正文配图。
-画面保持纯白留白，山瑞师兄必须亲手承担核心动作。
-```
-
-### 去掉图里的标题或错误文字
+### 去掉图里的标题或多余线条
 
 ```text
 Use $kylinwit-illustrations 帮我编辑这张图，去掉左上角的“流程图”标题，其他内容保持不变。
 ```
 
 更多示例见 [examples/prompts.md](examples/prompts.md)。
-
----
-
-## 工作流程
-
-这个 skill 的核心流程是：
-
-1. 读取文章、Markdown、Notion 内容、截图或用户给的主题
-2. 提炼核心观点、认知转折、流程结构和适合视觉化的段落
-3. 先输出 shot list：每张图只选一个认知锚点
-4. 为每张图选择结构类型：Workflow、系统局部、前后对比、角色状态、概念隐喻、方法分层、地图路线或小漫画分镜
-5. 重新发明一个低科技、机智但成立的物理隐喻
-6. 让山瑞师兄亲手承担核心动作
-7. 每张图单独调用图像模型生成（可附带 `assets/examples/01-enough-is-enough.png` 锁定人物与 1A 画风）
-8. 按 QA checklist 检查：纯白底、人物一致、道具纯白黑线、动作参与、中文标注、非 PPT 感、非旧案例复刻
-9. 保存最终 PNG，并报告用途和路径
 
 ---
 
@@ -191,13 +190,6 @@ Use $kylinwit-illustrations 帮我编辑这张图，去掉左上角的“流程�
 ├── assets/
 │   └── kylinwit-qrcode.png
 ├── examples/
-│   ├── images/
-│   │   ├── 01-enough-is-enough.png
-│   │   ├── 02-verify-the-source.png
-│   │   ├── 03-adjust-daily-load.png
-│   │   ├── 04-trust-by-evidence.png
-│   │   ├── 05-filter-the-noise.png
-│   │   └── 06-find-the-bottleneck.png
 │   └── prompts.md
 └── kylinwit-illustrations/
     ├── SKILL.md
@@ -207,10 +199,10 @@ Use $kylinwit-illustrations 帮我编辑这张图，去掉左上角的“流程�
     │   └── examples/
     │       ├── 01-enough-is-enough.png
     │       ├── 02-verify-the-source.png
-    │       ├── 03-adjust-daily-load.png
+    │       ├── 03-sleep-debt.png
     │       ├── 04-trust-by-evidence.png
-    │       ├── 05-filter-the-noise.png
-    │       └── 06-find-the-bottleneck.png
+    │       ├── 05-overprepared-doorway.png
+    │       └── 06-pull-one-thread.png
     └── references/
         ├── style-dna.md
         ├── shanrui-ip.md
@@ -219,18 +211,17 @@ Use $kylinwit-illustrations 帮我编辑这张图，去掉左上角的“流程�
         └── qa-checklist.md
 ```
 
-真正需要安装到 Agent 的是 Skill 子目录 `kylinwit-illustrations/`。根目录的 `README.md`、`LICENSE`、`NOTICE.md` 和 `examples/` 是仓库说明与示例文档。
+真正需要安装到 Agent 的是 Skill 子目录 `kylinwit-illustrations/`。根目录的 `README.md`、`LICENSE`、`NOTICE.md` 和 `examples/prompts.md` 是仓库说明与示例文档。
 
 ---
 
 ## 注意事项
 
-- 图片里的中文文字越短越稳定，一般控制在 2–6 处短词。
-- 每张图只讲一个核心结构，不要把文章做成说明书。
-- 山瑞师兄必须承担核心动作；如果擦掉人物画面仍然完全成立，说明他只是装饰。
+- 图片里的中文文字越短越稳定，一般控制在 2–6 处短词，绝不塞进元数据标题。
+- 每张图只讲一个核心结构，保持四边 15%–20% 纯白边距，不要把文章做成说明书。
+- 山瑞师兄必须亲手承担核心物理动作，物理逻辑要自洽；多人协作场景中，配角严格保持纯白黑线不着彩。
 - 概念道具坚持纯白黑线 + 极克制功能色，不要涂满杂乱彩色。
-- 示例图只用于校准人物形象、1A 画风、线条密度和留白比例，不要复刻构图。
-- AI 图像模型可能出现人物走形、错字、幻觉标签或多余标题，生成后需按 QA 清单检查。
+- 示例图只用于校准人物形象、1A 素白下摆画风、线条密度和留白比例，不要复刻构图。
 
 ---
 
@@ -239,8 +230,9 @@ Use $kylinwit-illustrations 帮我编辑这张图，去掉左上角的“流程�
 - [x] Fork 并同步上游 `helloianneo/ian-xiaohei-illustrations` 仓库基线
 - [x] 将 Skill 目录与调用名迁移为 `kylinwit-illustrations`
 - [x] 定义 KylinWit 专属 IP「山瑞师兄」与 1A 清爽编辑点彩风格 DNA
-- [x] 生成并替换为 6 张「山瑞师兄」1A 校准示例图与 Prompt 样例
-- [ ] 按需同步上游工作流改进并持续扩展多题材示例库
+- [x] 完成红队验收，修复提示词防泄漏、多人配角、多比例/双语与 1A 穿搭一致性规范
+- [x] 升级并精修 6 张「山瑞师兄」1A 黄金校准样片，消除重复二进制冗余
+- [ ] 按需同步上游工作流改进并持续扩展实战示例库
 
 ---
 
@@ -258,7 +250,7 @@ Use $kylinwit-illustrations 帮我编辑这张图，去掉左上角的“流程�
 
 本项目由 [darkhe](https://github.com/darkhe) 维护，Fork 并二次定制自 **Ian (伊恩)** 创作的开源项目 [helloianneo/ian-xiaohei-illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations)。
 
-本仓库沿用并改编了原项目的文章配图工作流与 Skill 组织架构，同时已将视觉 IP、风格 DNA 与内置校准示例图全面替换为 KylinWit 专属的「山瑞师兄」与 1A 清爽编辑点彩体系。关于原项目版权与署名说明详见 [NOTICE.md](NOTICE.md)。
+本仓库沿用并改编了原项目的文章配图工作流与 Skill 组织架构，同时已将视觉 IP、风格 DNA 与内置校准示例图全面替换为 KylinWit 专属的「山瑞师兄」与 1A 清爽编辑点彩体系。关于原项目版权与品牌权利说明详见 [NOTICE.md](NOTICE.md)。
 
 原作者链接：
 
