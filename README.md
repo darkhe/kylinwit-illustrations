@@ -61,15 +61,21 @@
 
 ![一团乱麻先抽一根](kylinwit-illustrations/assets/examples/06-pull-one-thread.png)
 
-### 头图 / 封面示例（全平台安全区 + 1A 杂志编辑感）
+### 头图 / 封面示例（独立杂志刊头版 · 暖瓷白 `#F5EFE5` + 出血色块 + `[山] 瑞师兄` 刊头）
 
-- **公众号头条封面（`2.35:1` 纯图无字版，核心视觉锁在中央 `1:1` 转发安全区）**：
+封面与纯白底正文配图刻意拉开层级：**暖瓷白底 + 品牌大色块 + 人物破框 + 顶部极简杂志刊头（`朱砂圆标「山」+ 瑞师兄` + 右上角 2–4 字中文栏目签）**，0.1 秒一眼分清封面与内页：
 
-![公众号 2.35:1 头图封面](kylinwit-illustrations/assets/examples/cover-01-wechat-banner.png)
+- **博客 / Notion / B站横版封面（`16:9` 完整杂志刊头 + 出血朱砂拱门 + 跨步破框）**：
 
-- **小红书竖版首图（`3:4` 编辑大标题版，上区手写粗墨标题 + 下区大隐喻）**：
+![博客 16:9 杂志刊头封面](kylinwit-illustrations/assets/examples/cover-03-blog-16x9.png)
 
-![小红书 3:4 竖版封面](kylinwit-illustrations/assets/examples/cover-02-xhs-vertical.png)
+- **小红书竖版首图（`3:4` 完整杂志刊头 + 出血玉石绿拱门 + 头部破框）**：
+
+![小红书 3:4 杂志刊头封面](kylinwit-illustrations/assets/examples/cover-02-xhs-vertical.png)
+
+- **公众号头条封面（`2.35:1` 暖瓷白纯图版，居中晴空青圆块 + 核心视觉锁在中央 `1:1` 转发安全区）**：
+
+![公众号 2.35:1 暖瓷白头图封面](kylinwit-illustrations/assets/examples/cover-01-wechat-banner.png)
 
 这些图片仅作画风与人物校准样例，不是构图模板。实际使用时应从当前文章重新发明物理隐喻，不要照抄已有案例的物件和构图。
 
@@ -100,7 +106,7 @@
 默认输出：
 
 - **正文配图**：默认 `16:9` 横版正文配图（一篇文章 4–8 张，含站位朝向、身体姿态、物理隐喻、功能色与短标注）
-- **全平台头图 / 封面**：支持公众号头条 `2.35:1`（中央 `1:1` 安全区）、公众号次条/卡片 `1:1`、博客/Notion/B站 `16:9`、小红书 `3:4`、GitHub Banner `2:1`、短视频 `9:16`（中段 `3:4` 安全区），支持**纯图无字版**与**极简手写大标题版**
+- **全平台头图 / 封面（独立杂志刊头版）**：暖瓷白 `#F5EFE5` 纸面底 + 出血品牌色块 + 人物破框 + 顶部 `[山] 瑞师兄` 杂志刊头与 2–4 字中文栏目签，支持公众号头条 `2.35:1`（中央 `1:1` 安全区纯图版）、公众号次条/卡片 `1:1`、博客/Notion/B站 `16:9`、小红书 `3:4`、GitHub Banner `2:1`、短视频 `9:16`（中段 `3:4` 安全区）
 - 最终 PNG 图片，保存到你的项目目录 `<workspace>/assets/<article-slug>-illustrations/`（头图命名 `00-cover-<platform>.png`）
 - 若当前 Agent 环境无内置生图工具，则自动降级输出完整 Shot List + 可直接复制的单张生图 Prompt 与参考图路径
 
@@ -221,7 +227,8 @@ Use $kylinwit-illustrations 帮我编辑这张图，去掉左上角的“流程�
     │       ├── 05-overprepared-doorway.png
     │       ├── 06-pull-one-thread.png
     │       ├── cover-01-wechat-banner.png
-    │       └── cover-02-xhs-vertical.png
+    │       ├── cover-02-xhs-vertical.png
+    │       └── cover-03-blog-16x9.png
     └── references/
         ├── style-dna.md
         ├── shanrui-ip.md
@@ -252,7 +259,7 @@ Use $kylinwit-illustrations 帮我编辑这张图，去掉左上角的“流程�
 - [x] 定义 KylinWit 专属 IP「山瑞师兄」与 1A 清爽编辑点彩风格 DNA
 - [x] 完成红队验收，修复提示词防泄漏、多人配角、多比例/双语与 1A 穿搭一致性规范
 - [x] 升级并精修 6 张「山瑞师兄」1A 黄金校准样片，消除重复二进制冗余
-- [x] 新增全平台「头图 / 封面模式」（`cover-patterns.md` + 公众号 `2.35:1` & 小红书 `3:4` 样图）
+- [x] 升级全平台「头图 / 封面模式」为**独立杂志刊头版**（暖瓷白 `#F5EFE5` + 出血品牌色块 + `[山] 瑞师兄` 极简刊头 + `2.35:1` / `3:4` / `16:9` 三套官方样图）
 - [ ] 按需同步上游工作流改进并持续扩展实战示例库
 
 ---
