@@ -43,7 +43,7 @@
   - 右侧紧接：**完整连贯的四个深墨黑汉字 `山瑞师兄`**（干净现代黑体/优雅宋体，四字完整绝不拆开，**严禁附带英文 `KYLINWIT` 或多余圆点**）。
   - 圆标底部与下方细黑线之间保留清晰的呼吸间隙，绝不紧贴压线。
 - **右上角（栏目分类签）**：默认放置 **2–4 个汉字** 的极细深墨灰/墨黑栏目分类签（按当前文章主题自动提炼，如 `AI 思考`、`身体节律`、`AI 协作`、`工具观察`、`系统方法`；用户可在指令中自定义栏目名，若用户说「不要右上角分类」则右上角保持纯留白）。
-- **刊头底线**：左右对齐的一条极细 `#11100F` 水平直线，将顶部刊头与下方封面正文清晰分隔，呈现 *Monocle* / 日系精装专栏感。
+- **刊头底线与隔离铁律**：左右对齐的一条极细 `#11100F` 水平直线，将顶部刊头与下方封面正文清晰分隔，呈现 *Monocle* / 日系精装专栏感。**严禁任何下方元素（大几何色块顶端、拱门弧线、人物头顶、道具或主标题）触碰、穿透或覆盖这条横线**——横线下方必须保留至少约 **3%–5% 画布高度** 的纯暖瓷白 `#F5EFE5` 干净隔离带，上下通透不打架。
 
 ### 2. 主副标题字阶规范（拒绝廉价营销海报）
 - **主标题**：严格控制在 **4–10 个汉字**（可自然分 1–2 行，允许 `AI / RAG / MCP` 等短英文词），采用有力、清爽、带编辑书卷气的**粗墨黑手写体或厚重宋体（`#11100F`）**。
@@ -72,6 +72,7 @@ Cover Visual DNA (Warm Porcelain Editorial Magazine Cover):
 
 Minimalist Top Magazine Masthead:
 - Across the top of the canvas (with comfortable 5-6% top and side margins), draw ONE ultra-thin crisp horizontal black hairline rule (#11100F).
+- Strictly protect the masthead hairline rule: leave a clean, empty warm-porcelain (#F5EFE5) breathing gap (~3-5% of canvas height) strictly BELOW the horizontal hairline rule so NO geometric color block, NO arch top, NO character hair, NO prop, and NO title ever touches, crosses, or overlaps the rule.
 - Above the rule on the far top-left (with crisp breathing space above the rule): place the small solid cinnabar-red (#D94E34) circular avatar badge containing a bold simplified black-and-white graphic portrait of Shanrui (matching shanrui-avatar-logo.png: spiky short hair, mustache + pointed goatee, cross-collar neckline — NO generic mountain icons and NO Chinese character inside the circle), immediately followed to its right by the complete, intact, unbroken four crisp black Chinese characters "山瑞师兄" (strictly NO English text "KYLINWIT", NO splitting the name).
 - Above the rule on the far top-right: {默认填：the clean, small, minimalist dark-ink Chinese column tag "{2-4字栏目签，如 AI 思考 / 身体节律 / 工具观察}" right-aligned to the rule | 若用户不要分类签则改为：leave the top-right above the rule completely blank}.
 
@@ -88,7 +89,7 @@ Cover visual metaphor & action:
 {一个概括全文核心冲突的放大版低科技物理隐喻 + 山瑞师兄的破框动作重心、朝向与干净地平线}
 
 Strict negative constraints:
-NO commercial poster gradients, NO neon/3D glowing text, NO heavy text boxes or stickers, NO English text "KYLINWIT", NO mountain-peak icons or text characters inside the red logo circle, NO splitting "山瑞师兄" into separate pieces, NO arrows or flowchart clutter, NO callout pointer lines, NO outer borders/frames, NO watermarks/signatures, NO floating unsupported objects, NO topknot/long hair/Hanfu sleeves/yin-yang symbols, NO red border along the bottom hem of the cardigan, NO anime sweat drops/sparkles/speech bubbles.
+NO commercial poster gradients, NO neon/3D glowing text, NO heavy text boxes or stickers, NO English text "KYLINWIT", NO mountain-peak icons or text characters inside the red logo circle, NO splitting "山瑞师兄" into separate pieces, NO geometric color block / arch / character / prop touching, crossing, or overlapping the top masthead hairline rule, NO arrows or flowchart clutter, NO callout pointer lines, NO outer borders/frames, NO watermarks/signatures, NO floating unsupported objects, NO topknot/long hair/Hanfu sleeves/yin-yang symbols, NO red border along the bottom hem of the cardigan, NO anime sweat drops/sparkles/speech bubbles.
 ```
 
 ### 模板 B · 公众号头条超宽封面（`2.35:1` 全宽刊头 + 中央 `1:1` 安全区两步法）
@@ -121,6 +122,7 @@ Strictly NO text, NO title, NO letters, NO numbers anywhere on the canvas (masth
 ## 五、头图 QA 额外核验点（叠加通用 QA 清单）
 
 - **专属头像刊头核验**：左上角是否严格为 **`[山瑞师兄朱砂圆底黑白头像] 山瑞师兄`**（头像清晰无变形、四字完整连贯不拆分、无 `KYLINWIT`、圆标与下方细线之间有明显呼吸间隙）？右上角栏目签是否清晰无错字且与底线齐平？
+- **刊头防遮挡核验**：水平细黑线上下是否完全干净通透？下方大几何色块顶端、人物、道具与主标题是否都与横线保持清晰暖瓷白空隙（零触碰、零穿透、零覆盖）？
 - **封面辨识度检查**：暖瓷白底色 `#F5EFE5` + 品牌几何大色块 + 人物破框层次是否完整到位？把它和纯白底正文配图并排放在一起，是否 0.1 秒就能区分谁是封面、谁是内页？
 - **公众号 `2.35:1` 裁切核验**：把图从正中裁出一个 `1:1` 正方形，确认山瑞师兄与核心隐喻 100% 落在正方形内、不切头不切核心物件，且左上角刊头名与右上角栏目签完全落在 `1:1` 裁切框外侧不出现残字。
 - **字阶与可读性**：缩到手机信息流卡片宽度，确认主标题 0.5 秒可读、零错字、没有贴边拥挤。
